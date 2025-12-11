@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda Navidad - Inicio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="Otraspaginas.html">Ver Tabla de Precios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h1>Tienda Navideña</h1>
+        <h2>Bienvenido a nuestra web</h2>
+    </header>
+
+    <main id="principal">
+        <h2>Nuestros Productos</h2>
+        <div style="text-align: center;"> <img src="src/navidad.jpg" alt="Arbol de navidad" height="300" width="300">
+            <img src="src/decoracion.jpg" alt="Decoracion de navidad" height="300" width="300">
+            <img src="src/ropa.jpg" alt="Ropa de navidad" height="300" width="300">
+        </div>
+        
+        <h2>Aquí tienes algunos de nuestros productos.</h2>
+
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form action="procesar.php" method="POST">
+                <p>Nombre: <input type="text" name="nombre" required></p>
+                <p>Correo: <input type="email" name="email" required></p>
+                <p>Mensaje: <textarea name="mensaje" required></textarea></p>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Hecho por Manuel Ruiz en 2025</p>
+    </footer>
+
+</body>
+</html>
